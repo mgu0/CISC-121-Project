@@ -8,7 +8,7 @@ CISC 121 Project by Michael Gu
 
 ## Project Description
 
-This project cuts a picture into thin strips and scrambles them. You can then pick a sorting algorithm and watch it put the picture back together one step at a time. Then, you can watch the picture slowly come back together as the algorithm runs.
+This project cuts a picture into thin strips and scrambles them. You can then pick a sorting algorithm and watch it put the picture back together one step at a time.
 
 The Searching tab works on the same picture. You click a strip and watch linear, binary or interpolation search look for it.
 
