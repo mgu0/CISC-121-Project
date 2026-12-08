@@ -24,7 +24,7 @@ The Searching tab works on the same picture. You click a strip and watch linear,
 - Linear, binary and interpolation search
 - Click any strip to make it the target
 - Binary and interpolation search show the strips in sorted order since they only work on sorted data
-- In binary search strips that have ruled out get darkened so you can see the search range shrink
+- In binary search, strips that have been ruled out get darkened so you can see the search range shrink
 
 **Controls**
 - Play, Pause and Step through one step at a time
